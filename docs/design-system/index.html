@@ -26,6 +26,7 @@
 <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
 <symbol id="i-funnel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 20a1 1 0 0 0 1.6.8l3-2.2a1 1 0 0 0 .4-.8v-4.4a1 1 0 0 1 .24-.65L21.7 4.6A1 1 0 0 0 20.94 3H3.06a1 1 0 0 0-.76 1.65l6.46 8.15a1 1 0 0 1 .24.65Z"/></symbol>
 <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.06 12.35a1 1 0 0 1 0-.7 10.75 10.75 0 0 1 19.88 0 1 1 0 0 1 0 .7 10.75 10.75 0 0 1-19.88 0"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-loader" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></symbol>
 <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
 <symbol id="i-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></symbol>
 <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
@@ -108,6 +109,7 @@
         <div class="swatch"><div class="swatch__chip" style="background:#8A94A6"></div><div class="swatch__body"><p class="swatch__role">Второстепенный текст</p><p class="swatch__hex">#8A94A6</p><p class="swatch__use">Иконки второго плана, плейсхолдеры, разделители; читаемый текст 12–14 px — #5F6673, см. ниже</p></div></div>
         <div class="swatch"><div class="swatch__chip" style="background:#F6F8F6"></div><div class="swatch__body"><p class="swatch__role">Фон базовый</p><p class="swatch__hex">#F6F8F6</p><p class="swatch__use">Страница каталога, верхняя служебная строка, подвал</p></div></div>
         <div class="swatch"><div class="swatch__chip" style="background:#EEF2EF"></div><div class="swatch__body"><p class="swatch__role">Панель секции</p><p class="swatch__hex">#EEF2EF</p><p class="swatch__use">Подложка блока, который нужно отделить на белой странице</p></div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#E2EAF4"></div><div class="swatch__body"><p class="swatch__role">Фон админки</p><p class="swatch__hex">#E2EAF4</p><p class="swatch__use">Рабочая область админки: под меню и содержимым. На сайте не применяется</p></div></div>
         <div class="swatch"><div class="swatch__chip" style="background:#FFFFFF;border-bottom:1px solid #E5E7EB"></div><div class="swatch__body"><p class="swatch__role">Поверхность</p><p class="swatch__hex">#FFFFFF</p><p class="swatch__use">Карточки, таблицы, поля ввода</p></div></div>
         <div class="swatch"><div class="swatch__chip" style="background:#E5E7EB"></div><div class="swatch__body"><p class="swatch__role">Границы</p><p class="swatch__hex">#E5E7EB</p><p class="swatch__use">Разделители, обводки, неактивные элементы</p></div></div>
         <div class="swatch"><div class="swatch__chip" style="background:#FFB020"></div><div class="swatch__body"><p class="swatch__role">Внимание</p><p class="swatch__hex">#FFB020</p><p class="swatch__use">МЗП, кратность, предупреждения</p></div></div>
@@ -504,6 +506,15 @@
             <div style="display:grid;gap:8px;justify-items:center"><button class="btn btn--primary btn--lg">В корзину</button><span class="swatch__hex">L · 48 px</span></div>
           </div>
           <p class="note">Радиус 8 px у всех размеров. Ширина — по содержимому, минимум 120 px; в панели заказа и на мобиле главное действие растягивается на всю ширину.</p>
+        </div>
+
+        <div class="card">
+          <p class="swatch__role" style="margin-bottom:14px">Ожидание</p>
+          <div class="row">
+            <button class="btn btn--secondary"><svg><use href="#i-download"/></svg>Скачать прайс</button>
+            <button class="btn btn--secondary is-busy" aria-busy="true"><svg><use href="#i-loader"/></svg>Скачать прайс</button>
+          </div>
+          <p class="note">Слева обычный вид, справа — пока готовится файл. Иконка заменяется на вращающийся <code>loader-circle</code>, один оборот в секунду. Подпись и ширина не меняются, повторный клик не действует. Если в системе включено «уменьшить движение», иконка стоит на месте.</p>
         </div>
       </div>
     </section>

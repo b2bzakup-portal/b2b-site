@@ -535,6 +535,10 @@ code, .mono {
 
 .btn:hover { text-decoration: none; }
 .btn svg { width: 16px; height: 16px; flex: none; }
+.btn.is-busy { cursor: progress; }
+.btn.is-busy svg { animation: btn-busy 1s linear infinite; }
+@keyframes btn-busy { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .btn.is-busy svg { animation: none; } }
 
 .btn--primary { background: var(--primary); color: #fff; }
 .btn--primary.is-hover { background: var(--primary-hover); }
